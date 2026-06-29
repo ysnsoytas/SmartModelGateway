@@ -1,0 +1,50 @@
+# Environments
+.env
+.venv/
+.venv-1/
+venv/
+env/
+ENV/
+
+# Python Caches & Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Node / Frontend Caches & Builds
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.eslintcache
+
+# Editor / IDE configuration
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local generated benchmark results (Option A)
+model_results.json
+champion_results.json
+best_performers.json
+champion_validation_scores.xlsx
+
+# Data directories (ignore uploads and answers, but keep directory structure via .gitkeep)
+data/uploads/*
+!data/uploads/.gitkeep
+data/answers/*
+!data/answers/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary scratch scripts
+scratch/
